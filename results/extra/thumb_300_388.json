@@ -1,0 +1,160 @@
+{
+  "source": "thumb_300_388.png",
+  "image_size_px": {
+    "width": 300,
+    "height": 388
+  },
+  "view": {
+    "index": 1,
+    "box_px": {
+      "x": 53,
+      "y": 67,
+      "w": 89,
+      "h": 118
+    },
+    "selected_because": "Ansicht 1 zeigt das bemaßte Längsprofil (Außenkontur) mit Gesamtlängen und Höhen, nicht nur eine Stirn- oder Teilansicht.",
+    "method": "hint",
+    "axis": "horizontal",
+    "material_blobs": 1,
+    "hatch_angle_deg": null
+  },
+  "contour": {
+    "closed": true,
+    "point_count": 6,
+    "bbox_px": {
+      "x": 53,
+      "y": 67,
+      "w": 75,
+      "h": 69
+    },
+    "area_px2": 4814.0,
+    "points_px": [
+      [
+        53,
+        87
+      ],
+      [
+        53,
+        135
+      ],
+      [
+        127,
+        135
+      ],
+      [
+        127,
+        67
+      ],
+      [
+        72,
+        67
+      ],
+      [
+        71,
+        71
+      ]
+    ]
+  },
+  "scale": null,
+  "dimensions_read": [
+    {
+      "text": "48",
+      "kind": "length",
+      "value": 48.0
+    },
+    {
+      "text": "15",
+      "kind": "length",
+      "value": 15.0
+    },
+    {
+      "text": "75",
+      "kind": "length",
+      "value": 75.0
+    },
+    {
+      "text": "40",
+      "kind": "length",
+      "value": 40.0
+    },
+    {
+      "text": "60",
+      "kind": "length",
+      "value": 60.0
+    }
+  ],
+  "validation": {
+    "confidence": 0.5,
+    "threshold": 0.6,
+    "needs_review": true,
+    "status": "unsicher – bitte manuell prüfen",
+    "checks": [
+      {
+        "name": "geschlossen",
+        "ok": true,
+        "detail": "6 Punkte, überschneidungsfrei",
+        "critical": true
+      },
+      {
+        "name": "ein_umriss",
+        "ok": true,
+        "detail": "1 Materialbereich(e)",
+        "critical": true
+      },
+      {
+        "name": "nicht_am_bildrand",
+        "ok": true,
+        "detail": "Abstand zum Blattrand 53 px",
+        "critical": true
+      },
+      {
+        "name": "plausible_flaeche",
+        "ok": true,
+        "detail": "4.1% der Blattfläche",
+        "critical": false
+      },
+      {
+        "name": "plausibles_seitenverhaeltnis",
+        "ok": true,
+        "detail": "b/h = 1.09",
+        "critical": false
+      },
+      {
+        "name": "plausible_punktzahl",
+        "ok": true,
+        "detail": "6 Punkte",
+        "critical": false
+      },
+      {
+        "name": "kein_rahmen_oder_masslinie",
+        "ok": true,
+        "detail": "Rechteckigkeit 0.93, füllt 49% der Ansicht",
+        "critical": false
+      },
+      {
+        "name": "materialbeweis",
+        "ok": false,
+        "detail": "kein Beleg – Materialfläche geraten, Konfidenz gedeckelt",
+        "critical": false
+      },
+      {
+        "name": "deckung_mit_zweitquelle",
+        "ok": false,
+        "detail": "68% – zählt nicht, der Umriss hat die Flächen selbst gewählt",
+        "critical": false
+      },
+      {
+        "name": "kontur_folgt_zeichnung",
+        "ok": true,
+        "detail": "100.0% auf gezeichneten Linien, längste freie Strecke 0 px (0.0% des Umfangs)",
+        "critical": true
+      },
+      {
+        "name": "masse_konsistent",
+        "ok": false,
+        "detail": "nur eine Zuordnung, Maßstab nicht überprüfbar",
+        "critical": false
+      }
+    ]
+  }
+}

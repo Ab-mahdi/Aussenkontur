@@ -1,0 +1,347 @@
+{
+  "source": "phpdRPSnm.png",
+  "image_size_px": {
+    "width": 990,
+    "height": 806
+  },
+  "view": {
+    "index": 1,
+    "box_px": {
+      "x": 20,
+      "y": 50,
+      "w": 570,
+      "h": 318
+    },
+    "selected_because": "Die Frontansicht zeigt das vollständige Längsprofil mit Außenkontur und Hauptmaßen (66, 50, 40, 14, R20, R16).",
+    "method": "edges",
+    "axis": "horizontal",
+    "material_blobs": 1,
+    "hatch_angle_deg": null
+  },
+  "contour": {
+    "closed": true,
+    "point_count": 44,
+    "bbox_px": {
+      "x": 114,
+      "y": 118,
+      "w": 368,
+      "h": 209
+    },
+    "area_px2": 60906.5,
+    "points_px": [
+      [
+        481,
+        123
+      ],
+      [
+        476,
+        123
+      ],
+      [
+        467,
+        134
+      ],
+      [
+        459,
+        134
+      ],
+      [
+        448,
+        126
+      ],
+      [
+        448,
+        122
+      ],
+      [
+        401,
+        121
+      ],
+      [
+        398,
+        118
+      ],
+      [
+        397,
+        121
+      ],
+      [
+        349,
+        121
+      ],
+      [
+        346,
+        118
+      ],
+      [
+        343,
+        121
+      ],
+      [
+        305,
+        121
+      ],
+      [
+        303,
+        139
+      ],
+      [
+        245,
+        139
+      ],
+      [
+        244,
+        136
+      ],
+      [
+        243,
+        140
+      ],
+      [
+        233,
+        140
+      ],
+      [
+        214,
+        146
+      ],
+      [
+        202,
+        156
+      ],
+      [
+        194,
+        156
+      ],
+      [
+        185,
+        145
+      ],
+      [
+        180,
+        145
+      ],
+      [
+        180,
+        150
+      ],
+      [
+        192,
+        158
+      ],
+      [
+        192,
+        168
+      ],
+      [
+        184,
+        184
+      ],
+      [
+        180,
+        200
+      ],
+      [
+        175,
+        202
+      ],
+      [
+        176,
+        213
+      ],
+      [
+        154,
+        280
+      ],
+      [
+        114,
+        281
+      ],
+      [
+        117,
+        282
+      ],
+      [
+        117,
+        323
+      ],
+      [
+        114,
+        324
+      ],
+      [
+        119,
+        326
+      ],
+      [
+        474,
+        326
+      ],
+      [
+        475,
+        172
+      ],
+      [
+        478,
+        171
+      ],
+      [
+        475,
+        170
+      ],
+      [
+        474,
+        160
+      ],
+      [
+        468,
+        146
+      ],
+      [
+        468,
+        136
+      ],
+      [
+        481,
+        128
+      ]
+    ]
+  },
+  "scale": null,
+  "dimensions_read": [
+    {
+      "text": "Ø26 H7 THRU",
+      "kind": "diameter",
+      "value": 26.0
+    },
+    {
+      "text": "R20",
+      "kind": "radius",
+      "value": 20.0
+    },
+    {
+      "text": "□12 H8",
+      "kind": "other",
+      "value": 12.0
+    },
+    {
+      "text": "R16",
+      "kind": "radius",
+      "value": 16.0
+    },
+    {
+      "text": "20",
+      "kind": "length",
+      "value": 20.0
+    },
+    {
+      "text": "66",
+      "kind": "length",
+      "value": 66.0
+    },
+    {
+      "text": "50",
+      "kind": "length",
+      "value": 50.0
+    },
+    {
+      "text": "40",
+      "kind": "length",
+      "value": 40.0
+    },
+    {
+      "text": "14",
+      "kind": "length",
+      "value": 14.0
+    },
+    {
+      "text": "67",
+      "kind": "length",
+      "value": 67.0
+    },
+    {
+      "text": "30",
+      "kind": "length",
+      "value": 30.0
+    },
+    {
+      "text": "10",
+      "kind": "length",
+      "value": 10.0
+    }
+  ],
+  "validation": {
+    "confidence": 0.867,
+    "threshold": 0.6,
+    "needs_review": false,
+    "status": "ok",
+    "checks": [
+      {
+        "name": "geschlossen",
+        "ok": true,
+        "detail": "44 Punkte, überschneidungsfrei",
+        "critical": true
+      },
+      {
+        "name": "ein_umriss",
+        "ok": true,
+        "detail": "1 Materialbereich(e)",
+        "critical": true
+      },
+      {
+        "name": "nicht_am_bildrand",
+        "ok": true,
+        "detail": "Abstand zum Blattrand 114 px",
+        "critical": true
+      },
+      {
+        "name": "plausible_flaeche",
+        "ok": true,
+        "detail": "7.6% der Blattfläche",
+        "critical": false
+      },
+      {
+        "name": "plausibles_seitenverhaeltnis",
+        "ok": true,
+        "detail": "b/h = 1.76",
+        "critical": false
+      },
+      {
+        "name": "plausible_punktzahl",
+        "ok": true,
+        "detail": "44 Punkte",
+        "critical": false
+      },
+      {
+        "name": "kein_rahmen_oder_masslinie",
+        "ok": true,
+        "detail": "Rechteckigkeit 0.79, füllt 42% der Ansicht",
+        "critical": false
+      },
+      {
+        "name": "materialbeweis",
+        "ok": true,
+        "detail": "Strichbreite trennt Körperkante von Maßlinie",
+        "critical": false
+      },
+      {
+        "name": "deckung_mit_zweitquelle",
+        "ok": true,
+        "detail": "86% Überlappung mit dem groben Umriss",
+        "critical": false
+      },
+      {
+        "name": "kontur_folgt_zeichnung",
+        "ok": true,
+        "detail": "98.7% auf gezeichneten Linien, längste freie Strecke 4 px (0.3% des Umfangs)",
+        "critical": true
+      },
+      {
+        "name": "masse_konsistent",
+        "ok": false,
+        "detail": "Abweichung zwischen Maßen 14.6%",
+        "critical": false
+      }
+    ]
+  }
+}

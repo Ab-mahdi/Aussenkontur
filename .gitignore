@@ -1,0 +1,19 @@
+# erzeugt
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+venv/
+
+# geheim
+.env
+
+# Editor / System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# eigene Notizen, nicht Teil der Abgabe
+docs/architektur.md
+docs/architektur.pdf

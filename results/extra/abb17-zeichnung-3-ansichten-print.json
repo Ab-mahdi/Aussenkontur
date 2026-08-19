@@ -1,0 +1,229 @@
+{
+  "source": "abb17-zeichnung-3-ansichten-print.png",
+  "image_size_px": {
+    "width": 1400,
+    "height": 787
+  },
+  "view": {
+    "index": 0,
+    "box_px": {
+      "x": 572,
+      "y": 127,
+      "w": 418,
+      "h": 352
+    },
+    "selected_because": "Ansicht 0 ist die Hauptansicht mit dem vollständigen Längsprofil und den meisten Maßen (70, 55, 50, 40, 20, Fasen und Langloch).",
+    "method": "hint",
+    "axis": "horizontal",
+    "material_blobs": 1,
+    "hatch_angle_deg": null
+  },
+  "contour": {
+    "closed": true,
+    "point_count": 12,
+    "bbox_px": {
+      "x": 653,
+      "y": 208,
+      "w": 300,
+      "h": 212
+    },
+    "area_px2": 45580.5,
+    "points_px": [
+      [
+        653,
+        208
+      ],
+      [
+        653,
+        388
+      ],
+      [
+        655,
+        391
+      ],
+      [
+        696,
+        419
+      ],
+      [
+        952,
+        419
+      ],
+      [
+        952,
+        336
+      ],
+      [
+        823,
+        335
+      ],
+      [
+        823,
+        237
+      ],
+      [
+        807,
+        221
+      ],
+      [
+        803,
+        220
+      ],
+      [
+        802,
+        216
+      ],
+      [
+        794,
+        208
+      ]
+    ]
+  },
+  "scale": null,
+  "dimensions_read": [
+    {
+      "text": "70",
+      "kind": "length",
+      "value": 70.0
+    },
+    {
+      "text": "55",
+      "kind": "length",
+      "value": 55.0
+    },
+    {
+      "text": "22",
+      "kind": "length",
+      "value": 22.0
+    },
+    {
+      "text": "7",
+      "kind": "length",
+      "value": 7.0
+    },
+    {
+      "text": "7",
+      "kind": "length",
+      "value": 7.0
+    },
+    {
+      "text": "50",
+      "kind": "length",
+      "value": 50.0
+    },
+    {
+      "text": "15",
+      "kind": "length",
+      "value": 15.0
+    },
+    {
+      "text": "10",
+      "kind": "length",
+      "value": 10.0
+    },
+    {
+      "text": "18,5",
+      "kind": "length",
+      "value": 18.5
+    },
+    {
+      "text": "7",
+      "kind": "length",
+      "value": 7.0
+    },
+    {
+      "text": "10",
+      "kind": "length",
+      "value": 10.0
+    },
+    {
+      "text": "40",
+      "kind": "length",
+      "value": 40.0
+    },
+    {
+      "text": "20",
+      "kind": "length",
+      "value": 20.0
+    },
+    {
+      "text": "10",
+      "kind": "length",
+      "value": 10.0
+    }
+  ],
+  "validation": {
+    "confidence": 0.5,
+    "threshold": 0.6,
+    "needs_review": true,
+    "status": "unsicher – bitte manuell prüfen",
+    "checks": [
+      {
+        "name": "geschlossen",
+        "ok": true,
+        "detail": "12 Punkte, überschneidungsfrei",
+        "critical": true
+      },
+      {
+        "name": "ein_umriss",
+        "ok": true,
+        "detail": "1 Materialbereich(e)",
+        "critical": true
+      },
+      {
+        "name": "nicht_am_bildrand",
+        "ok": true,
+        "detail": "Abstand zum Blattrand 208 px",
+        "critical": true
+      },
+      {
+        "name": "plausible_flaeche",
+        "ok": true,
+        "detail": "4.1% der Blattfläche",
+        "critical": false
+      },
+      {
+        "name": "plausibles_seitenverhaeltnis",
+        "ok": true,
+        "detail": "b/h = 1.42",
+        "critical": false
+      },
+      {
+        "name": "plausible_punktzahl",
+        "ok": true,
+        "detail": "12 Punkte",
+        "critical": false
+      },
+      {
+        "name": "kein_rahmen_oder_masslinie",
+        "ok": true,
+        "detail": "Rechteckigkeit 0.72, füllt 43% der Ansicht",
+        "critical": false
+      },
+      {
+        "name": "materialbeweis",
+        "ok": false,
+        "detail": "kein Beleg – Materialfläche geraten, Konfidenz gedeckelt",
+        "critical": false
+      },
+      {
+        "name": "deckung_mit_zweitquelle",
+        "ok": false,
+        "detail": "86% – zählt nicht, der Umriss hat die Flächen selbst gewählt",
+        "critical": false
+      },
+      {
+        "name": "kontur_folgt_zeichnung",
+        "ok": true,
+        "detail": "100.0% auf gezeichneten Linien, längste freie Strecke 0 px (0.0% des Umfangs)",
+        "critical": true
+      },
+      {
+        "name": "masse_konsistent",
+        "ok": false,
+        "detail": "nur eine Zuordnung, Maßstab nicht überprüfbar",
+        "critical": false
+      }
+    ]
+  }
+}

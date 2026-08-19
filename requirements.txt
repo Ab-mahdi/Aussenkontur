@@ -1,0 +1,11 @@
+# Obergrenzen auf die nächste Major: getestet gegen OpenCV 4.11 / NumPy 2.4,
+# OpenCV 5 ändert API-Details.
+opencv-python>=4.8,<5
+numpy>=1.24,<3
+
+# Deutungs-Schicht: Ansichtswahl, grober Umriss, Maßtexte. Braucht einen
+# ANTHROPIC_API_KEY; ohne den bricht der Lauf mit einer Meldung ab.
+anthropic>=0.40,<1
+python-dotenv>=1.0,<2
+
+pytest>=8.0,<10

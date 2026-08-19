@@ -1,0 +1,403 @@
+{
+  "source": "Drehteil.jpg",
+  "image_size_px": {
+    "width": 1753,
+    "height": 1240
+  },
+  "view": {
+    "index": 0,
+    "box_px": {
+      "x": 925,
+      "y": 136,
+      "w": 558,
+      "h": 489
+    },
+    "selected_because": "Bemaßte Längsschnittansicht A-A zeigt das komplette Längsprofil mit allen Durchmessern, Längen und Gewinden.",
+    "method": "hatch",
+    "axis": "horizontal",
+    "material_blobs": 1,
+    "hatch_angle_deg": 136.0
+  },
+  "contour": {
+    "closed": true,
+    "point_count": 26,
+    "bbox_px": {
+      "x": 976,
+      "y": 222,
+      "w": 386,
+      "h": 248
+    },
+    "area_px2": 67209.5,
+    "points_px": [
+      [
+        977,
+        304
+      ],
+      [
+        976,
+        375
+      ],
+      [
+        980,
+        417
+      ],
+      [
+        976,
+        418
+      ],
+      [
+        976,
+        439
+      ],
+      [
+        985,
+        440
+      ],
+      [
+        991,
+        469
+      ],
+      [
+        1035,
+        469
+      ],
+      [
+        1057,
+        445
+      ],
+      [
+        1082,
+        429
+      ],
+      [
+        1112,
+        420
+      ],
+      [
+        1131,
+        419
+      ],
+      [
+        1132,
+        438
+      ],
+      [
+        1285,
+        438
+      ],
+      [
+        1286,
+        400
+      ],
+      [
+        1361,
+        399
+      ],
+      [
+        1361,
+        291
+      ],
+      [
+        1286,
+        291
+      ],
+      [
+        1285,
+        253
+      ],
+      [
+        1132,
+        253
+      ],
+      [
+        1131,
+        271
+      ],
+      [
+        1111,
+        271
+      ],
+      [
+        1093,
+        266
+      ],
+      [
+        1061,
+        251
+      ],
+      [
+        1035,
+        222
+      ],
+      [
+        991,
+        222
+      ]
+    ],
+    "points_mm": [
+      [
+        0.08,
+        6.585
+      ],
+      [
+        0.0,
+        12.288
+      ],
+      [
+        0.321,
+        15.661
+      ],
+      [
+        0.0,
+        15.741
+      ],
+      [
+        0.0,
+        17.427
+      ],
+      [
+        0.723,
+        17.508
+      ],
+      [
+        1.205,
+        19.837
+      ],
+      [
+        4.738,
+        19.837
+      ],
+      [
+        6.505,
+        17.909
+      ],
+      [
+        8.513,
+        16.624
+      ],
+      [
+        10.922,
+        15.902
+      ],
+      [
+        12.448,
+        15.821
+      ],
+      [
+        12.528,
+        17.347
+      ],
+      [
+        24.816,
+        17.347
+      ],
+      [
+        24.896,
+        14.295
+      ],
+      [
+        30.92,
+        14.215
+      ],
+      [
+        30.92,
+        5.541
+      ],
+      [
+        24.896,
+        5.541
+      ],
+      [
+        24.816,
+        2.49
+      ],
+      [
+        12.528,
+        2.49
+      ],
+      [
+        12.448,
+        3.935
+      ],
+      [
+        10.842,
+        3.935
+      ],
+      [
+        9.396,
+        3.534
+      ],
+      [
+        6.826,
+        2.329
+      ],
+      [
+        4.738,
+        0.0
+      ],
+      [
+        1.205,
+        0.0
+      ]
+    ]
+  },
+  "scale": {
+    "mm_per_px": 0.080311,
+    "residual": 0.0042,
+    "assignments": [
+      {
+        "feature": "Gesamtlänge",
+        "value_mm": 31.0,
+        "size_px": 386.0
+      },
+      {
+        "feature": "Ø12",
+        "value_mm": 12.0,
+        "size_px": 148.8
+      }
+    ]
+  },
+  "dimensions_read": [
+    {
+      "text": "M5 x 0,75",
+      "kind": "thread",
+      "value": 5.0
+    },
+    {
+      "text": "15",
+      "kind": "length",
+      "value": 15.0
+    },
+    {
+      "text": "R9",
+      "kind": "radius",
+      "value": 9.0
+    },
+    {
+      "text": "10",
+      "kind": "length",
+      "value": 10.0
+    },
+    {
+      "text": "M 3",
+      "kind": "thread",
+      "value": 3.0
+    },
+    {
+      "text": "Ø12",
+      "kind": "diameter",
+      "value": 12.0
+    },
+    {
+      "text": "R40,5",
+      "kind": "radius",
+      "value": 40.5
+    },
+    {
+      "text": "6",
+      "kind": "length",
+      "value": 6.0
+    },
+    {
+      "text": "18,5",
+      "kind": "length",
+      "value": 18.5
+    },
+    {
+      "text": "26",
+      "kind": "length",
+      "value": 26.0
+    },
+    {
+      "text": "31",
+      "kind": "length",
+      "value": 31.0
+    }
+  ],
+  "validation": {
+    "confidence": 1.0,
+    "threshold": 0.6,
+    "needs_review": false,
+    "status": "ok",
+    "checks": [
+      {
+        "name": "geschlossen",
+        "ok": true,
+        "detail": "26 Punkte, überschneidungsfrei",
+        "critical": true
+      },
+      {
+        "name": "ein_umriss",
+        "ok": true,
+        "detail": "1 Materialbereich(e)",
+        "critical": true
+      },
+      {
+        "name": "nicht_am_bildrand",
+        "ok": true,
+        "detail": "Abstand zum Blattrand 222 px",
+        "critical": true
+      },
+      {
+        "name": "plausible_flaeche",
+        "ok": true,
+        "detail": "3.1% der Blattfläche",
+        "critical": false
+      },
+      {
+        "name": "plausibles_seitenverhaeltnis",
+        "ok": true,
+        "detail": "b/h = 1.56",
+        "critical": false
+      },
+      {
+        "name": "plausible_punktzahl",
+        "ok": true,
+        "detail": "26 Punkte",
+        "critical": false
+      },
+      {
+        "name": "kein_rahmen_oder_masslinie",
+        "ok": true,
+        "detail": "Rechteckigkeit 0.70, füllt 35% der Ansicht",
+        "critical": false
+      },
+      {
+        "name": "symmetrie_zur_achse",
+        "ok": true,
+        "detail": "99% deckungsgleich mit der Spiegelung an der waagerechten Achse",
+        "critical": false
+      },
+      {
+        "name": "materialbeweis",
+        "ok": true,
+        "detail": "Schraffur belegt die Materialfläche",
+        "critical": false
+      },
+      {
+        "name": "deckung_mit_zweitquelle",
+        "ok": true,
+        "detail": "79% Überlappung mit dem groben Umriss",
+        "critical": false
+      },
+      {
+        "name": "schraffur_innerhalb_kontur",
+        "ok": true,
+        "detail": "98.0% der Schraffur liegt in der Kontur",
+        "critical": true
+      },
+      {
+        "name": "kontur_folgt_zeichnung",
+        "ok": true,
+        "detail": "100.0% auf gezeichneten Linien, längste freie Strecke 0 px (0.0% des Umfangs)",
+        "critical": true
+      },
+      {
+        "name": "masse_konsistent",
+        "ok": true,
+        "detail": "Abweichung zwischen Maßen 0.4%",
+        "critical": false
+      }
+    ]
+  }
+}
